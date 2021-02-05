@@ -2,7 +2,7 @@
 ## El Equipo
 ### Nicolás Barragán Sánchez
 >![](https://avatars.githubusercontent.com/u/64807617?s=150&u=749df1b02747984ab0adefe170173c6a823b9359&v=4) 
->Estudiante de Ingeniería de sistemas
+>Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Cursando séptimo semestre. Conocimientos en Bases de Datos, C++, Java.
 ***
 
 ### Sergio Esteban Triana Bobadilla 
