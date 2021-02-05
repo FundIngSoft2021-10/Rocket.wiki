@@ -1,2 +1,2 @@
-[El Proyecto](https://github.com/FundIngSoft2021-10/Rocket/wiki#el-proyecto)
-[El Equipo](https://github.com/FundIngSoft2021-10/Rocket/wiki/ROCKET-Wiki!#el-equipo)
+* [El Proyecto](https://github.com/FundIngSoft2021-10/Rocket/wiki#el-proyecto)
+* [El Equipo](https://github.com/FundIngSoft2021-10/Rocket/wiki/ROCKET-Wiki!#el-equipo)
