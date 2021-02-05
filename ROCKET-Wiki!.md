@@ -9,6 +9,6 @@
 ### Sergio Esteban Triana Bobadilla 
 >![](https://avatars.githubusercontent.com/u/78234237?s=150&u=23b097f579adca4c58bd669dfc866f33bd061340&v=4)
 
->Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Conocimientos en Bases de Datos, C++, Java.
+>Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Conocimientos en Bases de Datos, C++, Java. Como ceo del proyecto pretendo hacer que mi equipo de trabajo sea eficaz en el desarrollo de cada uno de los requerimientos.
 ***
 
