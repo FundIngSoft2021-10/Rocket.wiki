@@ -3,12 +3,12 @@
 ### Nicolás Barragán Sánchez
 >![](https://avatars.githubusercontent.com/u/64807617?s=150&u=749df1b02747984ab0adefe170173c6a823b9359&v=4) 
 
->Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Cursando séptimo semestre. Conocimientos en Bases de Datos, C++, Java.
+Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Cursando séptimo semestre. Conocimientos en Bases de Datos, C++, Java.
 ***
 
 ### Sergio Esteban Triana Bobadilla 
 >![](https://avatars.githubusercontent.com/u/78234237?s=150&u=23b097f579adca4c58bd669dfc866f33bd061340&v=4)
 
->Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Conocimientos en Bases de Datos, C++, Java. Como ceo del proyecto pretendo hacer que mi equipo de trabajo sea eficaz en el desarrollo de cada uno de los requerimientos.
+Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Conocimientos en Bases de Datos, C++, Java.
 ***
 
