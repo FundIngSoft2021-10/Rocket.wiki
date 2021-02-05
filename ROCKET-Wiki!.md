@@ -16,3 +16,6 @@ Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Co
 
 Estudiante de Ingeniería de sistemas de 7mo semestre  en la Pontificia Universidad Javeriana. y cuento con conocimientos en: Java, Python, C++, C, MySql
 ***
+
+### Cristian David Gonzalez
+Artista escénico y estudiante de ingeniería de sistemas fuertemente apasionado por la música y la movida social. Conocimiento en bases de datos, C, C++ y Java.
