@@ -12,7 +12,7 @@ Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Cu
 Estudiante de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Conocimientos en Bases de Datos, C++, Java.
 ***
 ### Esteban Alejandro Villa Berrio
->![]()
+>![](https://avatars.githubusercontent.com/u/69251101?s=400&u=a65ab3d2fe2dfad61b816842a59cbd251202120a&v=4)
 
 Estudiante de Ingeniería de sistemas de 7mo semestre  en la Pontificia Universidad Javeriana. y cuento con conocimientos en: Java, Python, C++, C, MySql
 ***
