@@ -1,10 +1,10 @@
 # Bienvenidos a la Wiki de Rocket! 
 ## El Equipo
 ### Nicolás Barragán Sánchez
->![](https://avatars.githubusercontent.com/u/64807617?s=150&u=749df1b02747984ab0adefe170173c6a823b9359&v=4) <
+>![](https://avatars.githubusercontent.com/u/64807617?s=150&u=749df1b02747984ab0adefe170173c6a823b9359&v=4) >
 ***
 
 ### Sergio Esteban Triana Bobadilla 
->![](https://avatars.githubusercontent.com/u/78234237?s=150&u=23b097f579adca4c58bd669dfc866f33bd061340&v=4) <
+>![](https://avatars.githubusercontent.com/u/78234237?s=150&u=23b097f579adca4c58bd669dfc866f33bd061340&v=4) >
 ***
 
