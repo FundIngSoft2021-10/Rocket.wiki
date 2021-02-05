@@ -1,5 +1,5 @@
 # Bienvenidos a la wiki del proyecto Rocket!# # 
 
-## Nicolás Barragán 
+### Nicolás Barragán 
 
 ### Sergio Triana
