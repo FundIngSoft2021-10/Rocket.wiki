@@ -1,0 +1,1 @@
+Estudiante de Séptimo Semestre de la Pontificia Universidad Javeriana con conocimientos en C, C++,Java, Phyton, R 
