@@ -1,1 +1,1 @@
-[El Proyecto]([GitHub](https://github.com/))
+[ElProyecto]([GitHub](https://github.com/))
