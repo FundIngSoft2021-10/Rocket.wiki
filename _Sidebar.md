@@ -1,1 +1,1 @@
-([El Proyecto](https://github.com/))
+[El Proyecto](https://github.com/FundIngSoft2021-10/Rocket/wiki#el-proyecto)
