@@ -22,4 +22,4 @@ Estudiante de Ingeniería de sistemas de 7mo semestre  en la Pontificia Universi
 Artista escénico y estudiante de ingeniería de sistemas fuertemente apasionado por la música y la movida social. Conocimiento en bases de datos, C, C++ y Java.
 
 ### Julian Andres Carrillo Chiquisa
-Estudiante de Séptimo Semestre de la Pontificia Universidad Javeriana con conocimientos de Mysql, C, C++, Java, Pytho y R
+Estudiante de Séptimo Semestre de la Pontificia Universidad Javeriana con conocimientos de Mysql, C, C++, Java, Python y R
