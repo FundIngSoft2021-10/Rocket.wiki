@@ -1,1 +1,0 @@
-Aquí encontrará la entrega 1 y todos los archivos pertinentes para la misma. 
